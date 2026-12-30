@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "defaultPrompt": "Help me troubleshoot an IT issue using the Artscape IT Helpdesk Policy.",
+    "developerName": "Santhosh kumar",
+    "displayName": "IT Helpdesk Triage Pilot",
+    "longDescription": "Provides policy-grounded Tier-1 IT troubleshooting, security guidance, and incident SLA routing for Artscape employees. It does not perform live account resets or create tickets.",
+    "shortDescription": "Internal IT support triage"
+  },
+  "name": "it-helpdesk-triage-pilot",
+  "version": "0.1.4",
+  "description": "Tier-1 internal IT support assistant for VPN, SSO, password and MFA reset guidance, approved software, and SLA triage using the Artscape IT policy.",
+  "author": {
+    "name": "Santhosh kumar",
+    "email": "iamsanthoshmadurai@gmail.com"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}
